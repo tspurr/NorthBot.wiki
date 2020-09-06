@@ -20,6 +20,7 @@
 
 ## _Commands_
 ### .repOnOff [On/Off]
+ - **Administrator use only**
  - Turns the reputation system on and off on the server, allows for any combination of capitalization of "on" and "off"
  - The reputation system will still keep track of messages even when turned off, so users will still accumulate more reputation if the system is turned off at some point. On bot join it will start collecting reputation info.
  - The default system status is **FALSE** on server join
