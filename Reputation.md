@@ -1,5 +1,5 @@
 # **Reputation**
-## _Events_### 
+## _Events_
 ### on_member_join
  - Sends a DM to the new member of the guild, directing them to the rules and role sections of the server
  - Creates a document for the user in the userData collection section of the database
